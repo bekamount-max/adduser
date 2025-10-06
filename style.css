@@ -1,0 +1,181 @@
+body{
+text-align: center; 
+background-image: url(/decktop\ wallper.jpg);
+background-size: 100%;  
+background-repeat: no-repeat;
+}
+
+
+
+
+
+li{
+    background-color: green;
+    border: 1px solid black;
+    width: 800px;
+    height: 40px; 
+    list-style: none;
+    margin-left: 440px;
+    margin-top: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 10px;
+    border-radius: 20px;
+}
+
+
+
+.di{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+
+}
+
+
+.hidden{
+    display: none;
+}
+
+
+
+
+p{
+    color: red;
+    font-size: 30px;
+   
+}
+
+
+
+.btn{
+    background-color: greenyellow;
+    color: black;
+    font-size: 20px;
+    border-radius: 10px;
+    
+}
+
+
+#al{
+      font-size: 20px;
+  
+}
+
+
+#ol{
+      font-size: 20px;
+  
+}
+
+
+
+
+.hidden{
+    display: none;
+}
+
+
+
+#edit{
+    background-color: gold;
+    color: black;
+    font-size: 20px;
+    border-radius: 10px;
+    width: 170px;
+    
+}
+
+
+#editName{
+      font-size: 20px;
+  
+}
+
+
+#editAge{
+      font-size: 20px;
+  
+}
+
+.div{
+    padding: 20px 30px;
+    background-color: white;
+    margin-top: 30px;
+    margin: 400px;
+    border-radius: 20px;
+}
+
+.div:hover{
+
+    cursor: pointer;
+}
+
+#btn{
+    width: 40px;
+    height: 30px;
+    color: black;
+    border-radius: 10px;
+}
+
+.i{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hidden{
+    display: none;
+}
+
+
+
+
+form{
+    background-color: white;
+    width: 400px;
+    height: 300px;
+    margin-left: 650px;
+    padding: 10px 10px;
+    border-radius: 10px;
+    
+
+}
+
+
+
+#x{
+   margin-left: 350px;
+    font-size: 20px;
+    background-color: red;
+    border-radius: 10px;
+}
+
+
+
+
+#x:hover{
+cursor: pointer;
+}
+
+
+.overly{
+    background-color: rgb(0, 0, 0, 0.8);
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    width: 100%;
+    z-index: -1;
+}
+
+
+
+
+
+
+
+
+
+
+
